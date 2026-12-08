@@ -52408,7 +52408,8 @@ POZNÁMKA – Měří se zpravidla v radiánech jako úhlová šířka mezi dvě
             dcterms:title "Terminologická komise Českého úřadu zeměměřického a katastrálního"@cs ] .
 
 <https://slovník.gov.cz/terminologický-slovník-zeměměřictví-a-katastru-nemovitostí> a skos:ConceptScheme,
-        slovníky:slovník ;
+slovníky:slovník,
+  owl:Ontology ;
     dcterms:description "Výkladový slovník pojmů z oblasti zeměměřictní a katastru nemovitostí vypracovaný Výzkumným ústavem geodetickým, topografickým a kartografickým, v.v.i."@cs ;
     skos:prefLabel "Terminologický slovník zeměměřictví a katastru nemovitostí"@cs .
 

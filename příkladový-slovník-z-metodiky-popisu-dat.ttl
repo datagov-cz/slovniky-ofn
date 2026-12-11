@@ -2,11 +2,13 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix slovníky: <https://slovník.gov.cz/generický/datový-slovník-ofn-slovníků/pojem/> .
 @prefix time: <http://www.w3.org/2006/time#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/drží-řidičský-průkaz> a owl:Class,
         owl:ObjectProperty,
+        slovníky:pojem,
         skos:Concept ;
     rdfs:domain <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidič-evidovaný-v-registru-řidičů> ;
     rdfs:range <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidičský-průkaz> ;
@@ -15,30 +17,40 @@
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/jméno-držitele-řidičského-průkazu> a owl:Class,
         owl:DatatypeProperty,
+        slovníky:pojem,
         skos:Concept ;
     dcterms:conformsTo <https://www.e-sbirka.cz/eli/cz/sb/2000/361/2024-07-01/dokument/norma/cast_1/hlava_3/dil_2/par_105/odst_1/pism_a> ;
     dcterms:description "Řidičský průkaz obsahuje mj. jméno a příjmení držitele."@cs ;
+    rdfs:domain <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidičský-průkaz> ;
+    rdfs:range rdfs:Literal ;
     skos:inScheme <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat> ;
     skos:prefLabel "Jméno držitele řidičského průkazu"@cs .
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/název-obecního-úřadu-obce-s-rozšířenou-působností> a owl:Class,
         owl:DatatypeProperty,
+        slovníky:pojem,
         skos:Concept ;
     dcterms:conformsTo <https://www.e-sbirka.cz/eli/cz/sb/2000/361/2024-10-01/dokument/norma/cast_1/hlava_3/dil_2/par_105/odst_1/pism_i> ;
     dcterms:description "Řidičský průkaz obsahuje název úřadu, který řidičský průkaz vydal (což je vždy obecní úřad obce s rozšířenou působností)."@cs ;
+    rdfs:domain <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/obecní-úřad-obce-s-rozšířenou-působností> ;
+    rdfs:range rdfs:Literal ;
     skos:inScheme <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat> ;
     skos:prefLabel "Název obecního úřadu obce s rozšířenou působností"@cs .
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/příjmení-držitele-řidičského-průkazu> a owl:Class,
         owl:DatatypeProperty,
+        slovníky:pojem,
         skos:Concept ;
     dcterms:conformsTo <https://www.e-sbirka.cz/eli/cz/sb/2000/361/2024-07-01/dokument/norma/cast_1/hlava_3/dil_2/par_105/odst_1/pism_a> ;
     dcterms:description "Řidičský průkaz obsahuje mj. jméno a příjmení držitele."@cs ;
+    rdfs:domain <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidičský-průkaz> ;
+    rdfs:range rdfs:Literal ;
     skos:inScheme <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat> ;
     skos:prefLabel "Příjmení držitele řidičského průkazu"@cs .
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/sídlí-na-adrese> a owl:Class,
         owl:ObjectProperty,
+        slovníky:pojem,
         skos:Concept ;
     rdfs:domain <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/obecní-úřad-obce-s-rozšířenou-působností> ;
     rdfs:range <https://slovník.gov.cz/legislativní/sbírka/111/2009/pojem/adresa> ;
@@ -47,6 +59,7 @@
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/vydává-řidičský-průkaz> a owl:Class,
         owl:ObjectProperty,
+        slovníky:pojem,
         skos:Concept ;
     rdfs:domain <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/obecní-úřad-obce-s-rozšířenou-působností> ;
     rdfs:range <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidičský-průkaz> ;
@@ -54,6 +67,7 @@
     skos:prefLabel "vydává řidičský průkaz"@cs .
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/účastník-provozu-na-pozemních-komunikacích> a owl:Class,
+        slovníky:pojem,
         skos:Concept,
         <https://slovník.gov.cz/veřejný-sektor/pojem/typ-subjektu-práva> ;
     skos:definition "každý, kdo se přímým způsobem účastní provozu na pozemních komunikacích"@cs ;
@@ -62,6 +76,7 @@
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řídí-vozidlo> a owl:Class,
         owl:ObjectProperty,
+        slovníky:pojem,
         skos:Concept ;
     rdfs:domain <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidič> ;
     rdfs:range <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/vozidlo> ;
@@ -69,6 +84,7 @@
     skos:prefLabel "řídí vozidlo"@cs .
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/vozidlo> a owl:Class,
+        slovníky:pojem,
         skos:Concept,
         <https://slovník.gov.cz/veřejný-sektor/pojem/typ-objektu-práva> ;
     skos:definition "motorové vozidlo, nemotorové vozidlo nebo tramvaj"@cs ;
@@ -76,6 +92,7 @@
     skos:prefLabel "Vozidlo"@cs .
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidič-evidovaný-v-registru-řidičů> a owl:Class,
+        slovníky:pojem,
         skos:Concept,
         <https://slovník.gov.cz/veřejný-sektor/pojem/typ-subjektu-práva> ;
     rdfs:subClassOf <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidič> ;
@@ -85,6 +102,7 @@
     skos:prefLabel "Řidič evidovaný v registru řidičů"@cs .
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/obecní-úřad-obce-s-rozšířenou-působností> a owl:Class,
+        slovníky:pojem,
         skos:Concept,
         <https://slovník.gov.cz/veřejný-sektor/pojem/typ-subjektu-práva> ;
     dcterms:description "Úřad vydávající řidičský průkaz je vždy obecním úřadem obce s rozšířenou působností."@cs ;
@@ -92,6 +110,7 @@
     skos:prefLabel "Obecní úřad obce s rozšířenou působností"@cs .
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidičský-průkaz> a owl:Class,
+        slovníky:pojem,
         skos:Concept,
         <https://slovník.gov.cz/veřejný-sektor/pojem/typ-objektu-práva> ;
     skos:definition "Řidičský průkaz je veřejná listina, která osvědčuje řidičské oprávnění držitele a jeho rozsah a kterou držitel prokazuje své jméno, příjmení a podobu, jakož i další údaje v ní zapsané podle tohoto zákona."@cs ;
@@ -99,6 +118,7 @@
     skos:prefLabel "Řidičský průkaz"@cs .
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat/pojem/řidič> a owl:Class,
+        slovníky:pojem,
         skos:Concept,
         <https://slovník.gov.cz/veřejný-sektor/pojem/typ-subjektu-práva> ;
     dcterms:description "Řidič je tedy i cyklista, nejen řidič motorových vozidel – neváže se na něj nutně řidičské oprávnění."@cs ;
@@ -107,6 +127,7 @@
     skos:prefLabel "Řidič"@cs .
 
 <https://data.dia.gov.cz/příkladový-slovník-z-metodiky-popisu-dat> a owl:Ontology,
+        slovníky:slovník,
         skos:ConceptScheme ;
     dcterms:description "ukázkový slovník zákona o silničním provozu z metodiky. jedná se o příklad popisu; není garantován soulad tohoto slovníku s aktuálními zákony a jinými zdroji z této oblasti."@cs ;
     dcterms:modified [ a time:Instant ;

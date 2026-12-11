@@ -1,0 +1,545 @@
+{
+  "@context": "https://ofn.gov.cz/slovníky/2026-02-26/kompletní/kontext.jsonld",
+  "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí",
+  "typ": [
+    "Slovník",
+    "Tezaurus",
+    "Konceptuální model"
+  ],
+  "název": {
+    "cs": "Rejstřík svazků obcí"
+  },
+  "vytvořeno": {
+    "typ": "Časový okamžik",
+    "datum_a_čas": "2026-12-11T12:32:50+01:00"
+  },
+  "aktualizováno": {
+    "typ": "Časový okamžik",
+    "datum_a_čas": "2026-12-11T12:32:50+01:00"
+  },
+  "pojmy": [
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/funkce-orgánu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Funkce orgánu"
+      },
+      "definice": {
+        "cs": "Funkce orgánu dobrovolného svazku obcí, kterou vykonává konkrétní fyzická osoba."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ]
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/krajský-úřad",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Krajský úřad"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/129/2026-01-01/dokument/norma/hlava_1/dil_1/par_1/odst_3"
+      ],
+      "nadřazená-třída": [
+        "https://slovník.gov.cz/legislativní/sbírka/111/2009/pojem/orgán-veřejné-moci"
+      ]
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/obecní-úřad",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Obecní úřad"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2026-01-01/dokument/norma/cast_1/hlava_1/dil_1/par_5/odst_1"
+      ],
+      "nadřazená-třída": [
+        "https://slovník.gov.cz/legislativní/sbírka/111/2009/pojem/orgán-veřejné-moci"
+      ]
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/zdroj-výčtu-členů",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Zdroj výčtu členů"
+      },
+      "definice": {
+        "cs": "Zdroj aktuálně platného výčtu členských obcí - udává míru platnosti/ověřenosti. Položky jsou definovány číselníkem \"Zdroje výčtu členů dobrovolného svazku obcí\"."
+      },
+      "nadřazená-třída": [
+        "https://slovník.gov.cz/datový/číselníky/pojem/položka-číselníku"
+      ]
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/rejstřík-svazků-obcí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Rejstřík svazků obcí"
+      },
+      "alternativní-název": {
+        "cs": [
+          "RSO"
+        ]
+      },
+      "definice": {
+        "cs": "Rejstřík svazků obcí vedený u krajského úřadu příslušného podle sídla svazku obcí."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ]
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/obecní-úřad-jako-člen-dobrovolného-svazku-obcí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Obecní úřad jako člen dobrovolného svazku obcí"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_2"
+      ],
+      "nadřazená-třída": [
+        "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/obecní-úřad"
+      ]
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/orgán",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Orgán"
+      },
+      "definice": {
+        "cs": "Orgán dobrovolného svazku obcí."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ]
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/sbírka-listin",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Sbírka listin"
+      },
+      "definice": {
+        "cs": "Sbírka listin týkajících se dobrovolného svazku obcí (zakladatelská smlouva, stanovy apod.)"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ]
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/dobrovolný-svazek-obcí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Dobrovolný svazek obcí"
+      },
+      "alternativní-název": {
+        "cs": [
+          "DSO",
+          "svazek obcí"
+        ]
+      },
+      "definice": {
+        "cs": "Svazek obcí je právnickou osobou, která vede účetnictví podle zákona o účetnictví. "
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ],
+      "nadřazená-třída": [
+        "https://slovník.gov.cz/legislativní/sbírka/111/2009/pojem/orgán-veřejné-moci"
+      ]
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/webová-stránka-svazku-obcí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "webová stránka svazku obcí"
+      },
+      "definice": {
+        "cs": "webová stránka dobrovolného svazku obcí ve formátu URL "
+      },
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/dobrovolný-svazek-obcí"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/den-vzniku-členství",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "den vzniku členství"
+      },
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/obecní-úřad-jako-člen-dobrovolného-svazku-obcí"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/webová-stránka-sbírky-listin",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "webová stránka sbírky listin"
+      },
+      "definice": {
+        "cs": "webová stránka, kde je k dispozici uveřejněná sbírka listin"
+      },
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/sbírka-listin"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/den-vzniku-funkce",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "den vzniku funkce"
+      },
+      "definice": {
+        "cs": "Datum vzniku funkce orgánu dobrovolného svazku obcí"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/funkce-orgánu"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/název-funkce",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "název funkce"
+      },
+      "definice": {
+        "cs": "Název funkce orgánu svazku obcí"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/funkce-orgánu"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/název-orgánu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "název orgánu"
+      },
+      "definice": {
+        "cs": "Oficiální název orgánu svazku obcí (např. Valná hromada, Předsednictvo, Kontrolní komise)"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/orgán"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/den-zániku-funkce",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "den zániku funkce"
+      },
+      "definice": {
+        "cs": "Datum zrušení funkce orgánu dobrovolného svazku obcí"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/funkce-orgánu"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/den-zániku-členství",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "den zániku členství"
+      },
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/obecní-úřad-jako-člen-dobrovolného-svazku-obcí"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/způsob-jednání",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "způsob jednání"
+      },
+      "definice": {
+        "cs": "Text popisující, jakým způsobem orgán zastupuje svazek"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/orgán"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/předmět-činnosti-svazku-obcí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "předmět činnosti svazku obcí"
+      },
+      "definice": {
+        "cs": "předmět činnosti dobrovolného svazku obcí "
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/dobrovolný-svazek-obcí"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/webová-stránka-rejstříku-svazku-obcí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "webová stránka rejstříku svazku obcí"
+      },
+      "definice": {
+        "cs": "Webová stránka rejstříku svazku obcí"
+      },
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/rejstřík-svazků-obcí"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/právní-důvod-zrušení-svazku-obcí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "právní důvod zrušení svazku obcí"
+      },
+      "definice": {
+        "cs": "právní důvod zrušení dobrovolného svazku obcí "
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/dobrovolný-svazek-obcí"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/datum-zrušení-svazku-obcí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost"
+      ],
+      "název": {
+        "cs": "datum zrušení svazku obcí"
+      },
+      "definice": {
+        "cs": "datum zrušení dobrovolného svazku obcí "
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/128/2025-03-01/dokument/norma/cast_1/hlava_2/dil_3/par_49/odst_4"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/dobrovolný-svazek-obcí"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/vede-rejstřík-svazků-obcí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "vede rejstřík svazků obcí"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/rejstřík-svazků-obcí",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/krajský-úřad"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/spravuje-území-obce",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "spravuje území obce"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/legislativní/sbírka/128/2000/pojem/území-obce",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/obecní-úřad"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/spravuje-vyšší-územní-samosprávní-celek",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "spravuje vyšší územní samosprávní celek"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/legislativní/sbírka/347/1997/pojem/vyšší-územní-samosprávní-celek",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/krajský-úřad"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/je-členem-dobrovolného-svazku-obcí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je členem dobrovolného svazku obcí"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/dobrovolný-svazek-obcí",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/obecní-úřad-jako-člen-dobrovolného-svazku-obcí"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/je-orgánem-svazku-obcí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je orgánem svazku obcí"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/dobrovolný-svazek-obcí",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/orgán"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/je-zapsán-v-rejstříku",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je zapsán v rejstříku"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/rejstřík-svazků-obcí",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/dobrovolný-svazek-obcí"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/má-zdroj-výčtu-členů",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má zdroj výčtu členů"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/zdroj-výčtu-členů",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/dobrovolný-svazek-obcí"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/obsahuje-funkce",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "obsahuje funkce"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/funkce-orgánu",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/orgán"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/je-vykonávána-fyzickou-osobou",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je vykonávána fyzickou osobou"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/legislativní/sbírka/89/2012/pojem/fyzická-osoba",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/funkce-orgánu"
+    },
+    {
+      "iri": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/eviduje-sbírku-listin",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "eviduje sbírku listin"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/sbírka-listin",
+      "definiční-obor": "https://slovník.gov.cz/generický/rejstřík-svazků-obcí/pojem/dobrovolný-svazek-obcí"
+    }
+  ]
+}

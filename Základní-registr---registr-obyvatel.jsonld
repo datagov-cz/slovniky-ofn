@@ -1,0 +1,1430 @@
+{
+  "@context": "https://ofn.gov.cz/slovníky/2026-02-26/kompletní/kontext.jsonld",
+  "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel",
+  "typ": [
+    "Slovník",
+    "Tezaurus",
+    "Konceptuální model"
+  ],
+  "název": {
+    "cs": "Základní registr - registr obyvatel"
+  },
+  "vytvořeno": {
+    "typ": "Časový okamžik",
+    "datum_a_čas": "2026-12-08T16:16:26+01:00"
+  },
+  "aktualizováno": {
+    "typ": "Časový okamžik",
+    "datum_a_čas": "2026-12-08T16:16:26+01:00"
+  },
+  "pojmy": [
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ subjektu práva"
+      ],
+      "název": {
+        "cs": "Fyzická osoba vedená v Registru obyvatel"
+      },
+      "popis": {
+        "cs": "Subjekt údajů vedených v registru obyvatel,o kterém jsou v tomto registru vedeny referenční údaje a další údaje, o nichž tak stanoví zákon."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_16"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ subjektu práva"
+      ],
+      "název": {
+        "cs": "Státní občan České republiky"
+      },
+      "alternativní-název": {
+        "cs": [
+          "Občan"
+        ]
+      },
+      "popis": {
+        "cs": "Fyzická osoba, která má státní občanství České republiky."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2013/186/2022-02-01/dokument/norma/cast_1/hlava_2/dil_1/par_3",
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_17/pism_a"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číselník-pohlaví",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Číselník pohlaví"
+      },
+      "popis": {
+        "cs": "Číselník slouží pro vyplnění hodnoty údaje „Pohlaví“."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_1/par_3/odst_3/pism_c"
+      ],
+      "související-nelegislativní-zdroj": [
+        {
+          "typ": "Digitální objekt",
+          "url": "https://data.gov.cz/datová-sada?iri=https://data.gov.cz/zdroj/datové-sady/17651921/cb361bccab04ee29b82a771f4e4c34ef"
+        },
+        {
+          "typ": "Digitální objekt",
+          "url": "https://rpp-ais.egon.gov.cz/AISP/rest/verejne/ddciselniky/mdds/151/20250101"
+        }
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/pohlaví",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Pohlaví"
+      },
+      "popis": {
+        "cs": "Pohlaví je souhrn tělesných znaků, na jejichž základě společnost rozlišuje muže a ženy."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_c"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/doručovací-adresa",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Doručovací adresa"
+      },
+      "popis": {
+        "cs": "Adresa, kterou si občan zvolil pro doručování písemností."
+      },
+      "definice": {
+        "cs": "Adresa, na kterou mají být doručovány písemnosti podle jiného právního předpisu."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_d"
+      ],
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_2/par_10b"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/trvalý-pobyt",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Trvalý pobyt"
+      },
+      "definice": {
+        "cs": "Místem trvalého pobytu se rozumí adresa pobytu občana v České republice, která je vedena v základním registru obyvatel ve formě referenční vazby (kódu adresního místa) na referenční údaj o adrese v základním registru územní identifikace."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_2/par_10/odst_1"
+      ],
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_d"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/adresa-bez-vazby-na-ruian",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Adresa bez vazby na RUIAN"
+      },
+      "definice": {
+        "cs": "Adresa trvalého pobytu nebo doručovací adresa, které není přidělen kód adresního místa v základním registru územní identifikace, adres a nemovitostí."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_1/par_3/odst_3/pism_g"
+      ],
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_d"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číselník-států",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Číselník států"
+      },
+      "popis": {
+        "cs": "Číselník publikovaný DIA"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2003/489/0000-00-00"
+      ],
+      "související-nelegislativní-zdroj": [
+        {
+          "typ": "Digitální objekt",
+          "url": "https://view.officeapps.live.com/op/view.aspx?src=https://www.szrcr.cz/images/dokumenty/v%C3%BDvoj%C3%A1%C5%99i/testovac%C3%AD_data/ciselnik_statu_ROB.xls&wdOrigin=BROWSELINK"
+        }
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/stát",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Stát"
+      },
+      "popis": {
+        "cs": "Stát je základní územní mocenská jednotka. Státem se rozumí stát narození, stát uzavření manželství nebo partnerství, stát vzniku registrovaného partnerství a stát úmrtí. Stát rovněž vyjadřuje státní občanství občana."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_1/par_3/odst_3/pism_d",
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_1/par_3/odst_3/pism_n",
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_1/par_3/odst_3/pism_o",
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_1/par_3/odst_3/pism_t",
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_1/par_3/odst_4/pism_e",
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_1/par_3/odst_4/pism_f"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občanství",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Státní občanství"
+      },
+      "popis": {
+        "cs": "Právní vztah fyzické osoby a daného státu. Občan může mít více státních občanství - nemusí."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_g"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číselník-rodinného-stavu-a-registrovaného-partnerství",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Číselník rodinného stavu a registrovaného partnerství"
+      },
+      "popis": {
+        "cs": "Číselník slouží pro vyplnění hodnoty údaje „Rodinný stav“. - není lepší odkaz na číselník?"
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_1/par_3/odst_3/pism_n"
+      ],
+      "související-nelegislativní-zdroj": [
+        {
+          "typ": "Digitální objekt",
+          "url": "https://www.szrcr.cz/images/dokumenty/vývojáři/testovací_data/Ciselnik_Rodinnystav_partnerstvi.xlsx"
+        }
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/rodinný-stav-nebo-registrované-partnerství",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Rodinný stav nebo registrované partnerství"
+      },
+      "popis": {
+        "cs": "Postavení obyvatele podle jeho osobního stavu."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_i"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/identifikační-doklad",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Identifikační doklad"
+      },
+      "popis": {
+        "cs": "Jako identifikační doklad se používá například občanský průkaz, cestovní pas, vízový štítek, pobytový štítek"
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_j"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datová-schránka",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Datová schránka"
+      },
+      "definice": {
+        "cs": "Elektronické úložiště, které je určeno k doručování orgány veřejné moci, provádění úkonů vůči orgánům veřejné moci, dodávání dokumentů fyzických osob."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2008/300/2026-01-01/dokument/norma/par_2/odst_1"
+      ],
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_k"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/kvalifikovaný-certifikát-pro-elektronický-podpis",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Kvalifikovaný certifikát pro elektronický podpis"
+      },
+      "definice": {
+        "cs": "Kvalifikovaný certifikát pro elektronické podpisy vydává kvalifikovaný poskytovatel služeb vytvářejících důvěru."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2016/297/2023-04-01/dokument/norma/par_4a"
+      ],
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_m"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/data-potřebná-pro-elektronickou-identifikaci-a-autentizaci",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Data potřebná pro elektronickou identifikaci a autentizaci"
+      },
+      "popis": {
+        "cs": "Jsou uvedena včetně případného požadavku na doplnění fyzického prokázání totožnosti autentizací s využitím těchto dat, jde-li o subjekt údajů uvedený v § 17 písm. a), zákona 111/2009 Sb."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_n"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/druh-identifikačního-dokladu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Druh identifikačního dokladu"
+      },
+      "popis": {
+        "cs": "například občanský průkaz, cestovní pas, vízový štítek, pobytový štítek"
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_j"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číselník-druhů-identifikačního-dokladu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Číselník druhů identifikačního dokladu"
+      },
+      "popis": {
+        "cs": "Číselník obsahuje elektronicky čitelné doklady, například občanský průkaz, cestovní pas, vízový štítek, pobytový štítek apod."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_j"
+      ],
+      "související-nelegislativní-zdroj": [
+        {
+          "typ": "Digitální objekt",
+          "název": {
+            "cs": "https://www.szrcr.cz/images/dokumenty/vývojáři/testovací_data/Druh dokladu - prehled kodu.xlsx"
+          }
+        }
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/položka-číselníku",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Položka číselníku"
+      }
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číselník-typů-datové-schránky",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Číselník typů datové schránky"
+      },
+      "popis": {
+        "cs": "Číselník obsahuje elektronicky čitelné doklady, například občanský průkaz, cestovní pas, vízový štítek, pobytový štítek apod."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_j"
+      ],
+      "související-nelegislativní-zdroj": [
+        {
+          "typ": "Digitální objekt",
+          "název": {
+            "cs": "https://szrcr.cz/images/dokumenty/ROS/Ciselnik typu datovych schranek.pdf"
+          }
+        }
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/typ-datové-schránky",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída",
+        "Typ objektu práva"
+      ],
+      "název": {
+        "cs": "Typ datové schránky"
+      },
+      "popis": {
+        "cs": "Typ datové schránky se liší podle typu subjektu, u fyzických osob se jedná o datovou schránku fyzické osoby."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_k"
+      ],
+      "agenda": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/agenda/A101",
+      "agendový-informační-systém": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/isvs/8101"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/seznam-údajů-z-rob",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Seznam údajů z ROB"
+      },
+      "popis": {
+        "cs": "Sada údajů vydávaných z Registru obyvatel službami ISZR."
+      }
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/služba-základních-registrů-e276-robctiaifo2",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Služba základních registrů E276 – robCtiAifo2"
+      }
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/služba-základních-registrů-e277-robctihromadneaifo2",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Služba základních registrů E277 – robCtiHromadneAifo2"
+      }
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/služba-základních-registrů-e278-robctipodleudaju2",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Třída"
+      ],
+      "název": {
+        "cs": "Služba základních registrů E278 – robCtiPodleUdaju2"
+      }
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/jméno-popřípadě-jména",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Jméno, popřípadě jména"
+      },
+      "popis": {
+        "cs": "Jméno sloužící pro označení fyzické soby"
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_b"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/příjmení",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Příjmení"
+      },
+      "popis": {
+        "cs": "Příjmení sloužící k označení fyzické osoby"
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_a"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/rodné-příjmení",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Rodné příjmení"
+      },
+      "popis": {
+        "cs": "Příjmení uvedené v knize narození při narození dítěte, při určení nebo popření otcovství k dítěti, při osvojení dítěte, v souvislosti se změnou pohlaví, nebo při uzavření manželství rodičů po narození dítěte."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/301/2025-01-01/dokument/norma/cast_1/hlava_2/dil_2/par_68/odst_3",
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2000/133/2025-01-01/dokument/norma/cast_1/hlava_1/par_3/odst_3/pism_a",
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_a"
+      ],
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datum-narození",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Datum narození"
+      },
+      "popis": {
+        "cs": "Den, kdy se fyzická osoba narodila"
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_e"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "xsd:date",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/místo-narození-v-zahraničí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Místo narození v zahraničí"
+      },
+      "popis": {
+        "cs": "Místo mimo území České republiky, kde se fyzická osoba narodila."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_e"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datum-úmrtí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Datum úmrtí"
+      },
+      "popis": {
+        "cs": "Den, kdy fyzická osoba zemřela."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_f"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "xsd:date",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/místo-úmrtí-v-zahraničí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Místo úmrtí v zahraničí"
+      },
+      "popis": {
+        "cs": "Místo mimo území České republiky, kde občan zemřel."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_f"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datum-nabytí-právní-moci-prohlášení-za-mrtvého",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Datum nabytí právní moci prohlášení za mrtvého"
+      },
+      "popis": {
+        "cs": "Je-li vydáno rozhodnutí soudu o prohlášení za mrtvého, vede se den, který je v rozhodnutí uveden jako den smrti, popřípadě jako den, který nepřežil, a datum nabytí právní moci tohoto rozhodnutí."
+      },
+      "definice": {
+        "cs": "Datum nabytí právní moci rozhodnutí o prohlášení za mrtvého."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_f"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "xsd:date",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číslo-identifikačního-dokladu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Číslo identifikačního dokladu"
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_j"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/identifikační-doklad"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datum-skončení-platnosti-identifikačního-dokladu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Datum skončení platnosti identifikačního dokladu"
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_j"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/identifikační-doklad"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/identifikátor-datové-schránky",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Identifikátor datové schránky"
+      },
+      "definice": {
+        "cs": "K identifikaci datové schránky slouží identifikátor. Identifikátor není zaměnitelný s žádným jiným identifikátorem využívaným orgány veřejné moci."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2008/300/2026-01-01/dokument/norma/par_21"
+      ],
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_k"
+      ],
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datová-schránka"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/telefonní-číslo",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Telefonní číslo"
+      },
+      "definice": {
+        "cs": "Telefonní číslo pro veřejnou mobilní telefonní síť pro zasílání zvoleného okruhu informací"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_l"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "způsob-získání-údaje": "způsoby-získání:jiných-agend",
+      "typ-obsahu-údaje": "typy-obsahu:identifikační",
+      "způsoby-sdílení-údaje": [
+        "způsoby-sdílení:zpřístupňované-pro-výkon-agendy"
+      ],
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/adresa-elektronické-pošty",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Adresa elektronické pošty"
+      },
+      "definice": {
+        "cs": "Adresa elektronické pošty pro zasílání zvoleného okruhu informací."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_l"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "způsob-získání-údaje": "způsoby-získání:jiných-agend",
+      "typ-obsahu-údaje": "typy-obsahu:identifikační",
+      "způsoby-sdílení-údaje": [
+        "způsoby-sdílení:zpřístupňované-pro-výkon-agendy"
+      ],
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/sériové-číslo-kvalifikovaného-certifikátu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Sériové číslo kvalifikovaného certifikátu"
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_m"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/kvalifikovaný-certifikát-pro-elektronický-podpis"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/vydavatel-kvalifikovaného-certifikátu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Vydavatel kvalifikovaného certifikátu"
+      },
+      "definice": {
+        "cs": "Kvalifikovaný poskytovatel služeb vytvářejících důvěru poskytuje kvalifikovanou službu vytvářející důvěru na základě písemné smlouvy."
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2016/297/2023-04-01/dokument/norma/par_2"
+      ],
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_m"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/kvalifikovaný-certifikát-pro-elektronický-podpis"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/platnost-kvalifikovaného-certifikátu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Platnost kvalifikovaného certifikátu"
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_m"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/kvalifikovaný-certifikát-pro-elektronický-podpis"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datum-a-čas-zablokování",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Datum a čas zablokování"
+      },
+      "definice": {
+        "cs": "Datum a čas zablokování dat potřebných pro elektronickou identifikaci a autentizaci"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_n"
+      ],
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/data-potřebná-pro-elektronickou-identifikaci-a-autentizaci"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datum-a-čas-odblokování",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Datum a čas odblokování"
+      },
+      "definice": {
+        "cs": "Datum a čas odblokování dat potřebných pro elektronickou identifikaci a autentizaci"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_n"
+      ],
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/data-potřebná-pro-elektronickou-identifikaci-a-autentizaci"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/identifikační-data",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Identifikační data"
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_n"
+      ],
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/data-potřebná-pro-elektronickou-identifikaci-a-autentizaci"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/požadavek-na-doplnění-fyzického-prokázání-totožnosti",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Požadavek na doplnění fyzického prokázání totožnosti"
+      },
+      "definice": {
+        "cs": "Požadavek na doplnění fyzického prokázání totožnosti autentizací s využitím dat potřebných pro elektronickou identifikaci a autentizaci"
+      },
+      "definující-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_n"
+      ],
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/data-potřebná-pro-elektronickou-identifikaci-a-autentizaci"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/omezení-svéprávnosti",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vlastnost",
+        "Neveřejný údaj"
+      ],
+      "název": {
+        "cs": "Omezení svéprávnosti"
+      },
+      "popis": {
+        "cs": "Právní institut, kterým soud rozhodne o tom, že fyzická osoba není způsobilá nabývat pro sebe vlastním právním jednáním práva a zavazovat se k povinnostem (právně jednat). V ROB je uvedeno jako vlastnost s hodnotou A/N."
+      },
+      "související-ustanovení-právního-předpisu": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2012/89/2025-07-01/dokument/norma/cast_1/hlava_2/dil_2/oddil_2",
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_1/hlava_2/par_18/odst_1/pism_h"
+      ],
+      "je-sdílen-v-ppdf": true,
+      "ustanovení-dokládající-neveřejnost-údaje": [
+        "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2009/111/2026-01-01/dokument/norma/cast_2"
+      ],
+      "obor-hodnot": "http://www.w3.org/2000/01/rdf-schema#Literal",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-položkou-číselníku-pohlaví",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je položkou číselníku pohlaví"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číselník-pohlaví",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/pohlaví"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-pohlaví",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má pohlaví"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/pohlaví",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-na-adresním-místě",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je na adresním místě"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/legislativní/sbírka/111/2009/pojem/adresní-místo",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/trvalý-pobyt"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-adresním-místem-na-území-čr",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je adresním místem na území ČR"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/legislativní/sbírka/111/2009/pojem/adresní-místo",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/doručovací-adresa"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-doručovací-adresu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má doručovací adresu"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/doručovací-adresa",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-trvalý-pobyt",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má trvalý pobyt"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/trvalý-pobyt",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-poštovní-přihrádkou-nebo-dodávací-schránkou",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je poštovní přihrádkou nebo dodávací schránkou"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/adresa-bez-vazby-na-ruian",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/doručovací-adresa"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-adresou-v-zahraničí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je adresou v zahraničí"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/adresa-bez-vazby-na-ruian",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/doručovací-adresa"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-narození-v-čr-v-okresu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má místo narození v ČR v okresu"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/datový/vfr-1.8.0/pojem/okres",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-úmrtí-v-okrese",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má místo úmrtí v okrese"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/datový/vfr-1.8.0/pojem/okres",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-položkou-číselníku-států",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je položkou číselníku států"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číselník-států",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/stát"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-stát-úmrtí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má stát úmrtí"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/stát",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-stát-narození",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má stát narození"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/stát",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-státní-občanství",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má státní občanství"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občanství",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-občanstvím-státu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je občanstvím státu"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/stát",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občanství"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-položkou-číselníku-rodinných-stavů-a-registrovaného-partnerství",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je položkou číselníku rodinných stavů a registrovaného partnerství"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číselník-rodinného-stavu-a-registrovaného-partnerství",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/rodinný-stav-nebo-registrované-partnerství"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-rodinný-stav-nebo-registrované-partnerství",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má rodinný stav nebo registrované partnerství"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/rodinný-stav-nebo-registrované-partnerství",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-identifikační-doklad",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má identifikační doklad"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/identifikační-doklad",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-datovou-schránku",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má datovou schránku"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datová-schránka",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-kvalifikovaný-certifikát-pro-elektronický-podpis",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má kvalifikovaný certifikát pro elektronický podpis"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/kvalifikovaný-certifikát-pro-elektronický-podpis",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-uvedena-data-potřebná-pro-elektronickou-identifikaci-a-autentizaci",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má uvedena data potřebná pro elektronickou identifikaci a autentizaci"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/data-potřebná-pro-elektronickou-identifikaci-a-autentizaci",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-narození",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má místo narození"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/datový/vfr-1.8.0/pojem/obec",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-úmrtí",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má místo úmrtí"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/datový/vfr-1.8.0/pojem/obec",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-úmrtí-v-obvodu-prahy",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má místo úmrtí v obvodu Prahy"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/datový/vfr-1.8.0/pojem/městský-obvod-v-praze",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-narození-v-obvodu-prahy",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má místo narození v obvodu Prahy"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/datový/vfr-1.8.0/pojem/městský-obvod-v-praze",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-druh-identifikačního-dokladu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "má druh identifikačního dokladu"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/druh-identifikačního-dokladu",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/identifikační-doklad"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-položkou-číselníku-druhů-identifikačního-dokladu",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je položkou číselníku druhů identifikačního dokladu"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číselník-druhů-identifikačního-dokladu",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/druh-identifikačního-dokladu"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/se-liší-podle-typu-datové-schránky",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "se liší podle typu datové schránky"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/typ-datové-schránky",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datová-schránka"
+    },
+    {
+      "iri": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-položkou-číseníku-typů-datové-schránky",
+      "typ": [
+        "Pojem",
+        "Koncept",
+        "Vztah"
+      ],
+      "název": {
+        "cs": "je položkou číseníku typů datové schránky"
+      },
+      "obor-hodnot": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číselník-typů-datové-schránky",
+      "definiční-obor": "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/typ-datové-schránky"
+    }
+  ]
+}
